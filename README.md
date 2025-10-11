@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Imtiaz Uddin Ashrafi</h1>
 <h3 align="center">Full Stack Developer</h3>
 
-- 🌱 I’m currently working as Founding Software Engineer at an AI first startup company
+- 🌱 I’m currently working as Founding Software Engineer at a Stealth AI startup, recently got promoted to Tech Lead
 - 🪴 Working on few personal projects + DSA + continous improvement
 - 📫 How to reach me **iuashrafi@gmail.com**
 
