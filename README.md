@@ -2,8 +2,9 @@
 <h3 align="center">Full Stack Developer</h3>
 
 - 🌱 I’m currently working as Founding Software Engineer at a Stealth AI startup, recently got promoted to Tech Lead
+- Self Taught Programmer - building web applications since 2013
 - 🪴 Working on few personal projects + DSA + continous improvement
-- 📫 How to reach me **iuashrafi@gmail.com**
+- 📫 How to reach me **iuashrafi@gmail.com** - Reachout if you need my help
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
