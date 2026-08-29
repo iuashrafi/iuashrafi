@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Imtiaz Uddin Ashrafi</h1>
-<h3 align="center">Full Stack Developer</h3>
+<h3 align="center">Software Development Engineer</h3>
 
-- 🌱 I’m currently working as Founding Software Engineer at a Stealth AI startup, recently got promoted to Tech Lead
+- 🌱 I’m currently working as Founding Engineer/Tech Lead at a Stealth AI startup
 - Self Taught Programmer - building web applications since 2013
-- 🪴 Working on few personal projects + DSA + continous improvement
-- 📫 How to reach me **iuashrafi@gmail.com** - Reachout if you need my help
+- 🪴 Working on Personal Projects + DSA + HLD 
+- 📫 How to reach me **iuashrafi@gmail.com** - Reachout if you need any help
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
