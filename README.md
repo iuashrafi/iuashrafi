@@ -52,7 +52,7 @@
 - **AI Guru (Voice Assessment Platform):** Built a real-time voice-AI agent that simulates patient-conflict scenarios to assess soft skills; the platform is now used by 20,000+ hospital staff.
 
 ### Software Engineer Intern · Cybermind Works
-*Jul 2024 – Jan 2025 · Chennai, India*
+*Sep 2024 – Jan 2025 · Chennai, India*
 
 - Built typo-tolerant, semantic search over applicant profiles and PDF resumes using Typesense.
 - Automated applicant management by integrating Zoho Recruit, handling over 17,000 applicants, and implemented a subscription model using token-based access for employers.
